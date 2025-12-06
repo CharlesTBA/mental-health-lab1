@@ -1,0 +1,25 @@
+{
+  "name": "mental-health-wellness-companion",
+  "version": "1.0.0",
+  "description": "A web application designed to support mental health and wellness through various resources and AI-generated content.",
+  "main": "src/app.ts",
+  "scripts": {
+    "serve": "vue-cli-service serve",
+    "build": "vue-cli-service build",
+    "test": "jest"
+  },
+  "dependencies": {
+    "vue": "^3.0.0",
+    "axios": "^0.21.1",
+    "vue-router": "^4.0.0",
+    "vuex": "^4.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^4.0.0",
+    "jest": "^26.0.0",
+    "ts-jest": "^26.0.0",
+    "vue-jest": "^5.0.0"
+  },
+  "author": "Your Name",
+  "license": "MIT"
+}
